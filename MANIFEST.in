@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include auto_set_hide_toolbar *.css
+recursive-include auto_set_hide_toolbar *.csv
+recursive-include auto_set_hide_toolbar *.html
+recursive-include auto_set_hide_toolbar *.ico
+recursive-include auto_set_hide_toolbar *.js
+recursive-include auto_set_hide_toolbar *.json
+recursive-include auto_set_hide_toolbar *.md
+recursive-include auto_set_hide_toolbar *.png
+recursive-include auto_set_hide_toolbar *.py
+recursive-include auto_set_hide_toolbar *.svg
+recursive-include auto_set_hide_toolbar *.txt
+recursive-exclude auto_set_hide_toolbar *.pyc

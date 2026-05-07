@@ -1,0 +1,19 @@
+[project]
+name = "auto_set_hide_toolbar"
+authors = [
+    { name = "Mohamed Jamal Sharaf", email = "mohamed-jamal-sharaf@users.noreply.github.com" }
+]
+description = "Automatically sets hide_toolbar = 0 on all DocTypes on install and after every migrate."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.module]
+name = "auto_set_hide_toolbar"
